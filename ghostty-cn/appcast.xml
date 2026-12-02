@@ -2,37 +2,30 @@
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
-        <title>GhosttyCN</title>
+        <title>PaneJet</title>
         <item>
-            <title>0.11.0-cn.1</title>
-            <pubDate>Tue, 01 Dec 2026 04:05:41 +0000</pubDate>
-            <link>https://github.com/vein-cyber/ghostty-cn</link>
-            <sparkle:fullReleaseNotesLink>https://github.com/vein-cyber/ghostty-cn/releases/tag/v0.11.0-cn.1</sparkle:fullReleaseNotesLink>
-            <sparkle:version>11000001</sparkle:version>
-            <sparkle:shortVersionString>0.11.0-cn.1</sparkle:shortVersionString>
+            <title>0.11.0-cn.2</title>
+            <pubDate>Wed, 02 Dec 2026 01:56:37 +0000</pubDate>
+            <link>https://github.com/vein-cyber/panejet</link>
+            <sparkle:fullReleaseNotesLink>https://github.com/vein-cyber/panejet/releases/tag/v0.11.0-cn.2</sparkle:fullReleaseNotesLink>
+            <sparkle:version>11000002</sparkle:version>
+            <sparkle:shortVersionString>0.11.0-cn.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[# GhosttyCN 0.11.0-cn.1
+            <description sparkle:format="markdown"><![CDATA[# PaneJet 0.11.0-cn.2
 
 基于 Ghostty 1.4.1-dev。
 
-## 更新内容
+## GhosttyCN 更名为 PaneJet
 
-- 新增原生 macOS 设置窗口，支持按分类浏览、搜索和编辑 183 项配置。设置页配色随终端主题调整。
-- 主题、字体、光标、窗口标题栏、背景和应用图标支持即时预览。相关设置会提示何时生效。
-- 快捷键集中显示内置和自定义绑定，支持录制、编辑、停用和恢复。
-- 支持撤回未保存的修改，并可从最近 7 份配置备份恢复。将设置恢复为默认值时会清除对应的本地赋值。
-- 移除经典设置及其网页编辑器。原生设置会继续读取现有配置文件。
-
-## 安装提示
-
-- 支持 Apple Silicon 和 Intel Mac，可通过「检查更新」升级。从 v0.2.x 升级需手动安装一次。
-- 应用未经过 Apple 公证，首次打开可能需要在「系统设置 → 隐私与安全性」中确认。
+- 菜单、关于窗口和下载包统一使用 PaneJet。原 GitHub 仓库的新地址为 [vein-cyber/panejet](https://github.com/vein-cyber/panejet)。
+- 已安装的 GhosttyCN 可从应用菜单检查更新。应用继续读取已有的终端配置和偏好，`ghostty` 命令照常使用。
+- 手动更新时，先退出 GhosttyCN，再解压并打开 `PaneJet.app`。确认新版本可以正常启动后，即可移除旧应用。
 
 ]]></description>
-            <enclosure url="https://github.com/vein-cyber/ghostty-cn/releases/download/v0.11.0-cn.1/GhosttyCN-v0.11.0-cn.1-macos-universal.zip" length="35647882" type="application/octet-stream" sparkle:edSignature="KTIu7i0b9c24cu2KAIivgThiR33tDsxt164Ip++KKHxQRoK40hoJum/wRBFnrNb8lBDX11NwRRLpMDZJiXNPDQ=="></enclosure>
+            <enclosure url="https://github.com/vein-cyber/panejet/releases/download/v0.11.0-cn.2/PaneJet-v0.11.0-cn.2-macos-universal.zip" length="35642872" type="application/octet-stream" sparkle:edSignature="xs846fAEKMSsveYw7Hvpt4tlvs5IsgOcLc1C0guesYNm5uUB+wITQVqypzc1JFaqWjqPpdexl4Wm8zAco8ZeAA=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: zstePeZvLb7BDovwQjFAMkdd2mYcnq7xjEJAKUf6bjaa04gpl6IV/+qz9Xg8s3c0s95f8f9TZvi0nlxLjSMlDQ==
-length: 2286
+edSignature: mbeuHyUeErdhdmxr8OE+q5yFDSsVIVFnkn8IBSBwkQzaR8nvjOFbBKfNX/H+y4FWnVusxFDToNEW8c3XG78HCg==
+length: 1888
 -->
